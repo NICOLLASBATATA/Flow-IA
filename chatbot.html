@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow IA — ChatBot</title>
+    <link rel="stylesheet" href="chatbot.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Flow<span>IA</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Sobre Nós</a></li>
+        <li><a href="chatbot.html" class="active">ChatBot</a></li>
+      </ul>
+    </nav>
+
+    <div class="chat-wrapper">
+      <!-- Sidebar de histórico -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <button class="btn-new-chat" id="btnNewChat">+ Nova conversa</button>
+        </div>
+
+        <div class="sidebar-section-label">Conversas</div>
+        <div class="sessions-list" id="sessionsList"></div>
+
+        <div class="sidebar-tip">
+          <p class="tip-label">// dica</p>
+          <p>Suas conversas ficam salvas automaticamente no servidor.</p>
+        </div>
+      </aside>
+
+      <!-- Chat principal -->
+      <main class="chat-main">
+        <div class="chat-header">
+          <div>
+            <h1>ChatBot</h1>
+            <p class="chat-subtitle">
+              Powered by OpenRouter Model:Openai gpt-4-0-mini
+            </p>
+          </div>
+          <div class="header-badge">AI</div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <div class="chat-input-area">
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="userInput"
+              placeholder="Digite sua mensagem..."
+              autocomplete="off"
+            />
+            <button id="sendBtn">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+          <p class="input-hint">
+            Enter pra enviar · histórico salvo automaticamente
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="chatbot.js"></script>
+  </body>
+</html>
